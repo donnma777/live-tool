@@ -365,6 +365,37 @@
       ]
     },
     {
+      "id": "apps",
+      "title": "Windows アプリ",
+      "en": "Windows Apps",
+      "cards": [
+        {
+          "id": "kanade",
+          "name": "Kanade（奏）",
+          "links": [
+            {
+              "label": "ダウンロード",
+              "href": "https://github.com/donnma777/kanade-player/releases/latest",
+              "external": true
+            },
+            {
+              "label": "解説ページ",
+              "href": "kanade/",
+              "external": false
+            }
+          ],
+          "tag": "Windows アプリ",
+          "kind": "Windows",
+          "desc": "PC の中だけで動く無料の音楽プレイヤー。タグの編集と候補出し、ミュージックビデオ、CD の取り込み、形式の変換、AI からの操作まで。インストール不要で、ZIP を展開してすぐ使えます。",
+          "icon": [
+            "<path d=\"M9 18V5l12-2v13\" />",
+            "<circle cx=\"6\" cy=\"18\" r=\"3\" />",
+            "<circle cx=\"18\" cy=\"16\" r=\"3\" />"
+          ]
+        }
+      ]
+    },
+    {
       "id": "extensions",
       "title": "Chrome 拡張機能",
       "en": "Chrome Extensions",
